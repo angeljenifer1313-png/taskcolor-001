@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            /* Change text color and set a border color */
+.color-box {
+    color: #3357FF;                /* Text color */
+    border: 2px solid #FF5733;     /* Border color */
+    padding: 10px;
+}
+/* Set background color and image */
+.background-element {
+    background-color: #9c11af;
+    background-image: url('https://picsum.photos/100/200'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 20px;
+}
+
+.font-demo {
+    font-family: 'Helvetica Neue', Arial, sans-serif;  
+    font-size: 20px;                                 
+    font-weight: bold;                               
+    font-style: italic;                              
+}
+p{
+    color: #f1611a;               
+    text-align: center;           
+    text-decoration: underline;   
+    text-transform: uppercase;     
+    line-height: 1.8;              
+    letter-spacing: 2px;          
+    word-spacing: 5px;            
+    text-shadow: 2px 2px 4px grey; 
+    white-space: nowrap;          
+    text-overflow: ellipsis;       
+    width: 200px;
+}
+/* Step 1: Convert a Block element (e.g., div) into Inline */
+.block-to-inline {
+    display: inline;
+    background-color: rgb(79, 50, 185);
+}
+
+/* Step 2: Convert an Inline element (e.g., span) into Block */
+.inline-to-block {
+    display: block;
+    background-color: lightgreen;
+    margin-bottom: 5px;
+}
+
+/* Step 3: Create an inline-block element and set height and width */
+.inline-block-example {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    background-color: aqua;
+    border: 1px solid black;
+}
+        </style>
+
+    </head>
+    <body>
+        <p class="color-box">FEEDBACK</p>
+    
+        <h2 class="font-demo ">Types of Feedback</h2>
+        <ul class="font-demo">
+            <li>Positive</li>
+             <li>Negative</li>
+              
+        </ul>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore pariatur praesentium aliquam minima consequatur similique unde repudiandae labore, magnam, minus nulla vel quia aliquid sequi ex eaque eum sed excepturi. </p>
+<div class="block-to-inline">Hi..</div>
+<p> This the one of the <span class="inline-to-block ">paragragh</span>in this webpage</p>
+<div>Lorem ipsum <span class="inline-block-example ">dolor sit amet,</span>span> consectetur adipiscing elit. Vestibulum consequat scelerisque elit sit amet consequat. Aliquam erat volutpat. <span class="inline-block-example ">Aliquam</span> <span class="inline-block-example ">venenatis</span> gravida nisl sit amet facilisis. Nullam cursus fermentum velit sed laoreet. </div>
+    </body>
+</html>
